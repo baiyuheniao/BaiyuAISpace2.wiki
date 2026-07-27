@@ -4,7 +4,7 @@
 
 **BaiyuAISpace** 是一个专为开发者和 AI 爱好者打造的 LLM 客户端与 Agent 开发环境，基于 **Tauri 2 + Vue 3 + Rust** 构建。支持调用主流云端大模型 API，也支持通过 Ollama / LM Studio 运行本地模型——上手门槛低、自由度高、成本低廉。
 
-> 当前版本：**v0.2.0-beta.3**（Beta 公测阶段）。核心功能已完整可用并经过全场景测试，但仍可能存在未知问题，欢迎[提交 Issue](https://github.com/baiyuheniao/BaiyuAISpace2/issues/new/choose) 反馈。
+> 当前版本：**v0.2.0-beta.31**（Beta 公测阶段）。核心功能已完整可用并经过全场景测试，但仍可能存在未知问题，欢迎[提交 Issue](https://github.com/baiyuheniao/BaiyuAISpace2/issues/new/choose) 反馈。
 
 ## 核心设计理念
 
@@ -16,7 +16,7 @@
 
 ## 应用一览
 
-应用侧边栏共九个模块，本 Wiki 按模块组织功能文档：
+应用侧边栏共十个模块，本 Wiki 按模块组织功能文档：
 
 | 模块 | 功能 | 文档 |
 |---|---|---|
@@ -25,6 +25,7 @@
 | **RAG 知识库** | 导入文档构建向量知识库，对话中检索引用 | [[知识库RAG]] |
 | **MCP 模型工具** | 接入 MCP 工具服务器，让模型调用外部工具 | [[MCP工具]] |
 | **Local 本地部署** | 管理 Ollama / LM Studio / Docker 本地模型 | [[本地部署]] |
+| **迁移中心** | 安全导入 MCP、Skill 与项目规则 | [[迁移中心]] |
 | **Agents 协作团队** | 多 Agent 工作组：消息路由、圆桌会议、生命周期管理 | [[Agent Team协作团队]] |
 | **Cron 定时任务** | 单次 / 间隔 / 每天 / 每周调度，可唤醒 Agent | [[定时任务]] |
 | **History 历史记录** | 浏览与恢复历史会话 | [[对话与模型接入]] |
