@@ -4,7 +4,7 @@
 
 **BaiyuAISpace** 是一个专为开发者和 AI 爱好者打造的 LLM 客户端与 Agent 开发环境，基于 **Tauri 2 + Vue 3 + Rust** 构建。支持调用主流云端大模型 API，也支持通过 Ollama / LM Studio 运行本地模型——上手门槛低、自由度高、成本低廉。
 
-> 当前版本：**v0.2.0-beta.31**（Beta 公测阶段）。核心功能已完整可用并经过全场景测试，但仍可能存在未知问题，欢迎[提交 Issue](https://github.com/baiyuheniao/BaiyuAISpace2/issues/new/choose) 反馈。
+> 当前版本：**v0.2.0-beta.40**（Beta 公测阶段）。核心功能已完整可用并经过全场景测试，但仍可能存在未知问题，欢迎[提交 Issue](https://github.com/baiyuheniao/BaiyuAISpace2/issues/new/choose) 反馈。
 
 ## 核心设计理念
 
